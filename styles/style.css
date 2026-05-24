@@ -1,0 +1,33 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background-image: url(./../images/field.jpg);
+	background-size: cover;
+	
+
+}
+
+.ronaldo{
+    margin-left: 1000px;
+    margin-top: 2100px;
+    height: 800px;
+    animation-name: suii;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes suii {
+	from{ transform: translate(0px, 0px);
+	 }
+	to { transform: translate( 1200px, 0px);
+	 }
+
+}
+
+.suii{
+	display: inline-block;
+}
+
